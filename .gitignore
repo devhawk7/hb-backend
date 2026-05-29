@@ -1,0 +1,43 @@
+# Maven
+/target/
+/**/*.log
+!src/**/*.log
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# VS Code
+.vscode/
+.history/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Spring Boot dev tools
+spring-devtools.properties
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Environment
+.env
+
+# Optional application properties
+application-secret.yml
+
+# IDE workspace
+*.swp
+*~
